@@ -1,0 +1,90 @@
+[   0.0s] opened /dev/ttyACM0
+[   1.2s] start
+[   1.2s] echo:Marlin 2.0.0.144
+[   1.2s] echo: Last Updated:  | Author: (Aleph Objects Inc., LulzBot Git Repository)
+[   1.2s] echo:Compiled: Dec  8 2026
+[   1.2s] echo: Free Memory: 2502  PlannerBufferBytes: 1392
+[   5.2s] >>> G34
+[   5.2s] >>> M114
+[   6.4s] echo:V67 stored settings retrieved (658 bytes; crc 39471)
+[   6.4s] echo:  G21    ; Units in mm (mm)
+[   6.4s] echo:  M149 C ; Units in Celsius
+[   6.4s] echo:Steps per unit:
+[   6.4s] echo: M92 X100.70 Y100.00 Z1600.00 E838.50
+[   6.4s] echo:Maximum feedrates (units/s):
+[   6.4s] echo:  M203 X300.00 Y300.00 Z3.00 E25.00
+[   6.4s] echo:Maximum Acceleration (units/s2):
+[   6.4s] echo:  M201 X9000.00 Y9000.00 Z100.00 E9000.00
+[   6.4s] echo:Acceleration (units/s2): P<print_accel> R<retract_accel> T<travel_accel>
+[   6.4s] echo:  M204 P500.00 R3000.00 T500.00
+[   6.4s] echo:Advanced: B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> X<max_x_jerk> Y<max_y_jerk> Z<max_z_jerk> E<max_e_jerk>
+[   6.4s] echo:  M205 B20000.00 S0.00 T0.00 X8.00 Y8.00 Z0.40 E10.00
+[   6.4s] echo:Auto Bed Leveling:
+[   6.4s] echo:  M420 S0 Z0.00
+[   6.4s] echo:  G29 W I0 J0 Z-0.72075
+[   6.4s] echo:  G29 W I1 J0 Z-0.35950
+[   6.4s] echo:  G29 W I2 J0 Z-0.11700
+[   6.4s] echo:  G29 W I3 J0 Z0.04125
+[   6.4s] echo:  G29 W I4 J0 Z0.01125
+[   6.4s] echo:  G29 W I0 J1 Z-0.59650
+[   6.4s] echo:  G29 W I1 J1 Z-0.28687
+[   6.4s] echo:  G29 W I2 J1 Z-0.08812
+[   6.4s] echo:  G29 W I3 J1 Z0.09100
+[   6.4s] echo:  G29 W I4 J1 Z0.14200
+[   6.4s] echo:  G29 W I0 J2 Z-0.45525
+[   6.4s] echo:  G29 W I1 J2 Z-0.18050
+[   6.4s] echo:  G29 W I2 J2 Z-0.01737
+[   6.4s] echo:  G29 W I3 J2 Z0.13125
+[   6.6s] echo:  G29 W I4 J2 Z0.18400
+[   6.6s] echo:  G29 W I0 J3 Z-0.41600
+[   6.6s] echo:  G29 W I1 J3 Z-0.16187
+[   6.6s] echo:  G29 W I2 J3 Z-0.02937
+[   6.6s] echo:  G29 W I3 J3 Z0.08113
+[   6.6s] echo:  G29 W I4 J3 Z0.08763
+[   6.6s] echo:  G29 W I0 J4 Z-0.54537
+[   6.6s] echo:  G29 W I1 J4 Z-0.17375
+[   6.6s] echo:  G29 W I2 J4 Z-0.02387
+[   6.6s] echo:  G29 W I3 J4 Z0.06863
+[   6.6s] echo:  G29 W I4 J4 Z0.01300
+[   6.6s] echo:Material heatup parameters:
+[   6.6s] echo:  M145 S0 H200 B70 F0
+[   6.6s] echo:  M145 S1 H240 B110 F0
+[   6.6s] echo:PID settings:
+[   6.6s] echo:  M301 P58.16 I6.57 D128.64
+[   6.6s] echo:  M304 P177.79 I31.00 D679.70
+[   6.6s] echo:Z-Probe Offset (mm):
+[   6.6s] echo:  M851 Z-1.44
+[   6.6s] echo:Linear Advance:
+[   6.6s] echo:  M900 K0.00
+[   6.6s] echo:Filament load/unload lengths:
+[   6.6s] echo:  M603 L40.00 U80.00
+[   6.6s] echo:Backlash compensation:
+[   6.6s] echo:  M425 F0.00 X0.00 Y0.00 Z0.00 S3.00
+[   8.2s] echo:busy: processing
+[  10.2s] echo:busy: processing
+[  12.2s] echo:busy: processing
+[  15.2s] echo:busy: processing
+[  18.4s] echo:busy: processing
+[  20.4s] echo:busy: processing
+[  22.6s] echo:busy: processing
+[  25.8s] echo:busy: processing
+[  27.8s] echo:busy: processing
+[  29.8s] echo:busy: processing
+[  31.8s] echo:busy: processing
+[  33.8s] echo:busy: processing
+[  34.6s] X:110.00 Y:184.00 Z:8.44 E:0.00 Count X:11077 Y:18400 Z:13498
+[  34.6s] ITERATION: 1
+[  35.9s] echo:busy: processing
+[  37.9s] echo:busy: processing
+[  39.9s] echo:busy: processing
+[  41.9s] echo:busy: processing
+[  43.9s] echo:busy: processing
+[  45.9s] echo:busy: processing
+[  47.9s] echo:busy: processing
+[  48.7s] Error:Autolevel failed
+[  48.7s] Probing failed.
+[  48.7s] G34 aborted.
+[  48.7s] ok P15 B3
+[  48.7s] X:-5.00 Y:199.00 Z:6.44 E:0.00 Count X:-504 Y:19900 Z:10298
+[  48.7s] ok P15 B4
+[ 150.0s] closed; boot seen: True

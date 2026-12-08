@@ -1,0 +1,7 @@
+Reading 170516 bytes for flash from input file firmware.hex
+Writing 170516 bytes to flash
+Writing | ################################################## | 100% 27.36s
+Reading | ################################################## | 100% 21.38s
+170516 bytes of flash verified
+
+Avrdude done.  Thank you.

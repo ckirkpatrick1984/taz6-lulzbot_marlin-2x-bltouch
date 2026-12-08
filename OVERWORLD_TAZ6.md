@@ -27,7 +27,8 @@ X 100.70 / E 838.5).
 - `Conditionals_LulzBot.h`, BLTouch block:
   - Probe offsets **X +35, Y -49** (mount designer's X35.01 Y-48.99, rounded: the fork
     requires integers). Probe is 35 mm RIGHT of and 49 mm IN FRONT of the nozzle.
-  - Z offset default **-1.65** (designer's published M851; not yet measured on this printer).
+  - Z offset default **-1.65** (designer's published M851). Calibrated value **-1.44** is in EEPROM
+    (2026-12-08); the compiled default only matters after `M502`.
   - Grid boundaries (probe positions): **LEFT 30**, RIGHT 270, FRONT 10, BACK 245.
     - LEFT can't go below 15 (X_MIN_POS -20 + 35), or G29 aborts "out of bounds".
     - LEFT was 20 at first. That put the nozzle at X-15 Y59 for the first point, right on the
@@ -64,7 +65,7 @@ for the board as it sits in this printer.
 M92 X100.70 Y100.00 Z1600.00 E838.50
 M301 P58.16 I6.57 D128.64      ; nozzle PID, autotuned at 200 C (8 cycles)
 M304 P177.79 I31.00 D679.70    ; bed PID, autotuned at 60 C (8 cycles)
-M851 Z-1.65                    ; not yet calibrated
+M851 Z-1.44                    ; live-Z calibrated 2026-12-08 (was -1.65)
 M900 K0.00
 ```
 
@@ -94,15 +95,41 @@ Verified on hardware:
 - G29 5x5 mesh completes with the LEFT 30 grid (pad clearance not yet confirmed by eye).
 - LCD works.
 
+Done 2026-12-08: **Z offset -1.44** (saved, `M500`, read back). Two Teaching Tech first-layer
+runs over USB (`overworld/teachingtech/`), Cory adjusting live from the LCD (Tune > Probe Z Offset):
+-1.65 -> -1.40 -> -1.45 (stored from the LCD) -> -1.44. Cory: "things look good now".
+Two G29 meshes that day agree within ~0.06 mm at every point (probe is repeatable).
+
 Not done / open:
-1. **Z offset (live-Z first-layer test)**. Run `overworld/orca/FL5SQ_OW.gcode`, adjust Z while
-   it prints (LCD Z offset, or `M290 Z...`), then `M500`. Two runs were stopped before the first
-   layer (wiper pad; then the filament broke and needs reloading).
+1. (done: Z offset, above)
 2. G29 is slow: ~6.5 min for 25 points (~15 s a point). Worth looking at.
 3. After the first G28 the head ended at X110 Y184; expected nozzle X105 Y189 (probe at
    X/Y center minus offset). 5 mm each way, harmless, not explained.
-4. X gantry out of level (see mesh).
+4. (done: X gantry, see "Dual Z / G34 auto-align" below)
 5. Orca preset (`overworld/orca/`) made 2026-12-07; not yet used for a real print.
+
+## Dual Z / G34 auto-align (2026-12-08)
+
+- **Wiring:** left Z motor on the RAMBo **Z** header (Z1), right Z motor on the **E1** motor header (Z2),
+  each on its own plug (Cory rewired 2026-12-08). Direction checked: a 1 mm Z move lifts both sides.
+- **Firmware:** `LULZBOT_USE_Z2_ON_E1` (Configuration_LulzBot.h, only with the BLTouch) turns on
+  `Z_DUAL_STEPPER_DRIVERS` + `Z_STEPPER_AUTO_ALIGN`. Z2 lands on E1 by itself (pins.h `Z2_E_INDEX`).
+  G34 probe points X 30 / 270, Y 150 (probe positions), up to 5 passes, target 0.02 mm.
+  LCD: **Motion > Auto Z-Align**. Stock build (BLTouch off) is byte-identical with or without this.
+- **Fix in G34_M422.cpp:** the LulzBot fork keeps the probe input off except inside G28/G29
+  (`LULZBOT_ENABLE_PROBE_PINS`); upstream G34 never switched it on, so the BLTouch triggered but was
+  ignored and the nozzle hit the bed. G34 now switches it on, and again after its own homing.
+- **Z current 750 mA** on both Z drivers (was LulzBot's 1075 mA, meant for two motors on one driver):
+  at 1075 the left motor (Z driver never idles) got too hot to hold. 750 tested first with live
+  `M907 Z135 B135`: G34 0.08 -> 0.01 mm in 2 passes, full G29 OK.
+- **Result:** G34 0.45 -> 0.02 mm in 4 passes on the first run. G29 spread 0.98 mm (left-low tilt)
+  -> 0.46 mm; what is left is the bed itself (edges and corners low, worst front-left -0.44).
+- firmware.hex sha1 `0c05f5b503a709b9d7fdc35472e5712b1e939081` (Flash 66.1 %, RAM 68.9 %),
+  built on Ubuntu with PlatformIO 6.2 (`uv tool install platformio`), flashed with PlatformIO's avrdude.
+- **When to run G34 (Cory, 2026-12-08): from the LCD only, after the printer has been moved or bumped.
+  Not in the start G-code** (the gantry held within 0.08 mm between runs; G34 adds ~2 min a print).
+- **Z motor temperatures at 750 mA: accepted** (Cory, 2026-12-08).
+- One G29 failure ("Autolevel failed" at the back-left point, at 1075 mA, unobserved) did not repeat.
 
 ## Flashing (Mac or Ubuntu)
 
@@ -133,9 +160,13 @@ then `M502` / `M500` and re-enter the stored settings above.
 | `tools/home.py` | `G28`, then `M114` and `M119`. |
 | `orca/Lulzbot Taz 6 BLTouch (Overworld).json` | Orca printer preset (inherits the system `Lulzbot Taz 6 0.5 nozzle`; only the start G-code differs). Copy into Orca's `user/default/machine/` folder, then restart Orca. |
 | `orca/start.gcode` | Its start G-code: G28 (BLTouch), bed to temp, G29, M420 S1, nozzle to temp, purge line. No washer moves, no G12 wipe. |
+| `teachingtech/FL_TT_OW.gcode`, `build_firstlayer.py` | Teaching Tech first-layer test (Cory's choice over Orca's, 2026-12-08): 0.5/0.30, 5 squares at X/Y 34-246 inside the G29 grid, PLA 195/55, 30 mm/s, `M221 S38` for 2.85 mm, `M75`/`M77` so the LCD shows Tune during a USB print, bed and nozzle heat together. The script rebuilds it offline from Teaching Tech's own js (byte-identical to the website's output before our additions). |
+| `g34/test-750ma.gcode` | The 2026-12-08 test that chose 750 mA: alarm reset, live `M907 Z135 B135`, G28, G34, G29 V3 (prints each point), motors off. Stream it with `tools/stream.py`. |
 | `orca/first-layer-5sq-taz6.stl`, `orca/FL5SQ_OW.gcode` | Live-Z test: five 40 mm squares, one 0.425 mm layer, PLA 195 C / bed 55 C. |
 | `logs/` | 2026-12-07 evidence: before/after flash reads, avrdude logs, PID autotune, pin test, first G28, mesh run. |
 | `backup/` | The original 2.0.9.0.13 firmware read off this printer. |
 
-Run the tools with `uv run --no-project --with pyserial python3 -I overworld/tools/<script> PORT ...`.
+Run the tools with `uv run --no-project -p 3.14 --with pyserial python3 -I overworld/tools/<script> PORT ...`.
+On Ubuntu (2026-12-08) Python 3.13 fails to open the port at 250000 baud (`termios.error 22`); 3.14 works.
+The user needs to be in `dialout` (added 2026-12-08). A USB print gets the LCD Tune menu only after `M75`.
 **Opening the port resets the board**, so never open it during an SD print.

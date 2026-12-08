@@ -1,0 +1,395 @@
+[   0.0s] opened /dev/ttyACM0
+[   1.2s] start
+[   1.2s] echo:Marlin 2.0.0.144
+[   1.2s] echo: Last Updated:  | Author: (Aleph Objects Inc., LulzBot Git Repository)
+[   1.2s] echo:Compiled: Dec  8 2026
+[   1.2s] echo: Free Memory: 2502  PlannerBufferBytes: 1392
+[   5.2s] >>> M140 S55
+[   5.2s] >>> G28
+[   5.2s] >>> M190 S55
+[   5.2s] >>> G29
+[   5.2s] >>> M400
+[   5.2s] >>> M140 S0
+[   8.4s] echo:V67 stored settings retrieved (658 bytes; crc 39471)
+[   8.4s] echo:  G21    ; Units in mm (mm)
+[   8.4s] echo:  M149 C ; Units in Celsius
+[   8.4s] echo:Steps per unit:
+[   8.4s] echo: M92 X100.70 Y100.00 Z1600.00 E838.50
+[   8.4s] echo:Maximum feedrates (units/s):
+[   8.4s] echo:  M203 X300.00 Y300.00 Z3.00 E25.00
+[   8.4s] echo:Maximum Acceleration (units/s2):
+[   8.4s] echo:  M201 X9000.00 Y9000.00 Z100.00 E9000.00
+[   8.4s] echo:Acceleration (units/s2): P<print_accel> R<retract_accel> T<travel_accel>
+[   8.4s] echo:  M204 P500.00 R3000.00 T500.00
+[   8.4s] echo:Advanced: B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> X<max_x_jerk> Y<max_y_jerk> Z<max_z_jerk> E<max_e_jerk>
+[   8.4s] echo:  M205 B20000.00 S0.00 T0.00 X8.00 Y8.00 Z0.40 E10.00
+[   8.4s] echo:Auto Bed Leveling:
+[   8.4s] echo:  M420 S0 Z0.00
+[   8.4s] echo:  G29 W I0 J0 Z-0.72075
+[   8.4s] echo:  G29 W I1 J0 Z-0.35950
+[   8.4s] echo:  G29 W I2 J0 Z-0.11700
+[   8.4s] echo:  G29 W I3 J0 Z0.04125
+[   8.4s] echo:  G29 W I4 J0 Z0.01125
+[   8.4s] echo:  G29 W I0 J1 Z-0.59650
+[   8.4s] echo:  G29 W I1 J1 Z-0.28687
+[   8.4s] echo:  G29 W I2 J1 Z-0.08812
+[   8.4s] echo:  G29 W I3 J1 Z0.09100
+[   8.4s] echo:  G29 W I4 J1 Z0.14200
+[   8.4s] echo:  G29 W I0 J2 Z-0.45525
+[   8.4s] echo:  G29 W I1 J2 Z-0.18050
+[   8.4s] echo:  G29 W I2 J2 Z-0.01737
+[   8.4s] echo:  G29 W I3 J2 Z0.13125
+[   8.4s] echo:  G29 W I4 J2 Z0.18400
+[   8.4s] echo:  G29 W I0 J3 Z-0.41600
+[   8.4s] echo:  G29 W I1 J3 Z-0.16187
+[   8.4s] echo:  G29 W I2 J3 Z-0.02937
+[   8.4s] echo:  G29 W I3 J3 Z0.08113
+[   8.4s] echo:  G29 W I4 J3 Z0.08763
+[   8.4s] echo:  G29 W I0 J4 Z-0.54537
+[   8.4s] echo:  G29 W I1 J4 Z-0.17375
+[   8.4s] echo:  G29 W I2 J4 Z-0.02387
+[   8.4s] echo:  G29 W I3 J4 Z0.06863
+[   8.4s] echo:  G29 W I4 J4 Z0.01300
+[   8.4s] echo:Material heatup parameters:
+[   8.4s] echo:  M145 S0 H200 B70 F0
+[   8.4s] echo:  M145 S1 H240 B110 F0
+[   8.4s] echo:PID settings:
+[   8.4s] echo:  M301 P58.16 I6.57 D128.64
+[   8.4s] echo:  M304 P177.79 I31.00 D679.70
+[   8.4s] echo:Z-Probe Offset (mm):
+[   8.4s] echo:  M851 Z-1.44
+[   8.4s] echo:Linear Advance:
+[   8.4s] echo:  M900 K0.00
+[   8.4s] echo:Filament load/unload lengths:
+[   8.4s] echo:  M603 L40.00 U80.00
+[   8.4s] echo:Backlash compensation:
+[   8.4s] echo:  M425 F0.00 X0.00 Y0.00 Z0.00 S3.00
+[   8.4s] ok P15 B0
+[  10.2s] echo:busy: processing
+[  12.2s] echo:busy: processing
+[  14.2s] echo:busy: processing
+[  16.2s] echo:busy: processing
+[  18.8s] echo:busy: processing
+[  20.8s] echo:busy: processing
+[  22.8s] echo:busy: processing
+[  24.8s] echo:busy: processing
+[  26.8s] echo:busy: processing
+[  28.8s] echo:busy: processing
+[  30.8s] echo:busy: processing
+[  32.8s] echo:busy: processing
+[  34.8s] echo:busy: processing
+[  35.6s] X:110.00 Y:184.00 Z:8.44 E:0.00 Count X:11077 Y:18400 Z:13498
+[  35.6s] ok P15 B0
+[  35.6s]  T:23.44 /0.00 B:31.86 /55.00 @:0 B@:103 W:?
+[  36.6s]  T:23.47 /0.00 B:32.06 /55.00 @:0 B@:103 W:?
+[  37.6s]  T:23.53 /0.00 B:32.36 /55.00 @:0 B@:103 W:?
+[  37.6s] echo:busy: processing
+[  38.7s]  T:23.50 /0.00 B:32.75 /55.00 @:0 B@:103 W:?
+[  39.7s]  T:23.50 /0.00 B:32.81 /55.00 @:0 B@:103 W:?
+[  39.7s] echo:busy: processing
+[  40.7s]  T:23.50 /0.00 B:33.14 /55.00 @:0 B@:103 W:?
+[  41.7s]  T:23.53 /0.00 B:33.25 /55.00 @:0 B@:103 W:?
+[  41.7s] echo:busy: processing
+[  42.7s]  T:23.53 /0.00 B:33.64 /55.00 @:0 B@:103 W:?
+[  43.7s]  T:23.47 /0.00 B:33.67 /55.00 @:0 B@:103 W:?
+[  43.7s] echo:busy: processing
+[  44.7s]  T:23.50 /0.00 B:34.06 /55.00 @:0 B@:103 W:?
+[  45.7s]  T:23.53 /0.00 B:34.14 /55.00 @:0 B@:103 W:?
+[  45.7s] echo:busy: processing
+[  46.7s]  T:23.56 /0.00 B:34.44 /55.00 @:0 B@:103 W:?
+[  47.7s]  T:23.50 /0.00 B:34.64 /55.00 @:0 B@:103 W:?
+[  47.7s] echo:busy: processing
+[  48.7s]  T:23.50 /0.00 B:34.94 /55.00 @:0 B@:103 W:?
+[  49.7s] echo:busy: processing
+[  49.7s]  T:23.53 /0.00 B:35.06 /55.00 @:0 B@:103 W:?
+[  50.7s]  T:23.53 /0.00 B:35.33 /55.00 @:0 B@:103 W:?
+[  51.7s] echo:busy: processing
+[  51.7s]  T:23.53 /0.00 B:35.44 /55.00 @:0 B@:103 W:?
+[  52.7s]  T:23.50 /0.00 B:35.65 /55.00 @:0 B@:103 W:?
+[  53.7s] echo:busy: processing
+[  53.7s]  T:23.53 /0.00 B:35.77 /55.00 @:0 B@:103 W:?
+[  54.7s]  T:23.50 /0.00 B:35.96 /55.00 @:0 B@:103 W:?
+[  55.7s] echo:busy: processing
+[  55.7s]  T:23.56 /0.00 B:36.15 /55.00 @:0 B@:103 W:?
+[  56.7s]  T:23.47 /0.00 B:36.33 /55.00 @:0 B@:103 W:?
+[  57.7s] echo:busy: processing
+[  57.7s]  T:23.56 /0.00 B:36.58 /55.00 @:0 B@:103 W:?
+[  58.7s]  T:23.47 /0.00 B:36.65 /55.00 @:0 B@:103 W:?
+[  59.7s] echo:busy: processing
+[  59.7s]  T:23.50 /0.00 B:36.92 /55.00 @:0 B@:103 W:?
+[  60.7s]  T:23.53 /0.00 B:36.98 /55.00 @:0 B@:103 W:?
+[  61.7s] echo:busy: processing
+[  61.7s]  T:23.53 /0.00 B:37.25 /55.00 @:0 B@:103 W:?
+[  62.7s]  T:23.53 /0.00 B:37.33 /55.00 @:0 B@:103 W:?
+[  63.7s] echo:busy: processing
+[  63.7s]  T:23.47 /0.00 B:37.67 /55.00 @:0 B@:103 W:?
+[  64.7s]  T:23.56 /0.00 B:37.75 /55.00 @:0 B@:103 W:?
+[  65.7s] echo:busy: processing
+[  65.7s]  T:23.50 /0.00 B:37.94 /55.00 @:0 B@:103 W:?
+[  66.7s]  T:23.50 /0.00 B:38.04 /55.00 @:0 B@:103 W:?
+[  67.7s] echo:busy: processing
+[  67.7s]  T:23.50 /0.00 B:38.31 /55.00 @:0 B@:103 W:?
+[  68.7s]  T:23.59 /0.00 B:38.38 /55.00 @:0 B@:103 W:?
+[  69.7s] echo:busy: processing
+[  69.7s]  T:23.53 /0.00 B:38.65 /55.00 @:0 B@:103 W:?
+[  70.7s]  T:23.47 /0.00 B:38.71 /55.00 @:0 B@:103 W:?
+[  71.7s] echo:busy: processing
+[  71.7s]  T:23.56 /0.00 B:38.98 /55.00 @:0 B@:103 W:?
+[  72.7s]  T:23.56 /0.00 B:39.13 /55.00 @:0 B@:103 W:?
+[  73.7s] echo:busy: processing
+[  73.7s]  T:23.50 /0.00 B:39.29 /55.00 @:0 B@:103 W:?
+[  74.7s]  T:23.53 /0.00 B:39.54 /55.00 @:0 B@:103 W:?
+[  75.7s] echo:busy: processing
+[  75.7s]  T:23.62 /0.00 B:39.65 /55.00 @:0 B@:103 W:?
+[  76.7s]  T:23.59 /0.00 B:39.83 /55.00 @:0 B@:103 W:?
+[  77.7s] echo:busy: processing
+[  77.7s]  T:23.56 /0.00 B:40.00 /55.00 @:0 B@:103 W:?
+[  78.7s]  T:23.56 /0.00 B:40.27 /55.00 @:0 B@:103 W:?
+[  79.7s] echo:busy: processing
+[  79.7s]  T:23.59 /0.00 B:40.35 /55.00 @:0 B@:103 W:?
+[  80.7s]  T:23.59 /0.00 B:40.65 /55.00 @:0 B@:103 W:?
+[  81.7s] echo:busy: processing
+[  81.7s]  T:23.56 /0.00 B:40.69 /55.00 @:0 B@:103 W:?
+[  82.7s]  T:23.62 /0.00 B:41.00 /55.00 @:0 B@:103 W:?
+[  83.7s] echo:busy: processing
+[  83.7s]  T:23.56 /0.00 B:41.10 /55.00 @:0 B@:103 W:?
+[  84.7s]  T:23.59 /0.00 B:41.28 /55.00 @:0 B@:103 W:?
+[  85.7s] echo:busy: processing
+[  85.7s]  T:23.53 /0.00 B:41.36 /55.00 @:0 B@:103 W:?
+[  86.7s]  T:23.59 /0.00 B:41.56 /55.00 @:0 B@:103 W:?
+[  87.7s] echo:busy: processing
+[  87.7s]  T:23.66 /0.00 B:41.68 /55.00 @:0 B@:103 W:?
+[  88.7s]  T:23.69 /0.00 B:41.83 /55.00 @:0 B@:103 W:?
+[  89.7s] echo:busy: processing
+[  89.7s]  T:23.69 /0.00 B:41.99 /55.00 @:0 B@:103 W:?
+[  90.7s]  T:23.62 /0.00 B:42.11 /55.00 @:0 B@:103 W:?
+[  91.7s] echo:busy: processing
+[  91.7s]  T:23.59 /0.00 B:42.32 /55.00 @:0 B@:103 W:?
+[  92.7s]  T:23.75 /0.00 B:42.39 /55.00 @:0 B@:103 W:?
+[  93.7s] echo:busy: processing
+[  93.7s]  T:23.62 /0.00 B:42.63 /55.00 @:0 B@:103 W:?
+[  94.7s]  T:23.59 /0.00 B:42.68 /55.00 @:0 B@:103 W:?
+[  95.7s] echo:busy: processing
+[  95.7s]  T:23.56 /0.00 B:42.91 /55.00 @:0 B@:103 W:?
+[  96.7s]  T:23.62 /0.00 B:42.98 /55.00 @:0 B@:103 W:?
+[  97.7s] echo:busy: processing
+[  97.7s]  T:23.66 /0.00 B:43.24 /55.00 @:0 B@:103 W:?
+[  98.7s]  T:23.75 /0.00 B:43.38 /55.00 @:0 B@:103 W:?
+[  99.7s] echo:busy: processing
+[  99.7s]  T:23.75 /0.00 B:43.47 /55.00 @:0 B@:103 W:?
+[ 100.7s]  T:23.84 /0.00 B:43.64 /55.00 @:0 B@:103 W:?
+[ 101.7s] echo:busy: processing
+[ 101.7s]  T:23.81 /0.00 B:43.76 /55.00 @:0 B@:103 W:?
+[ 102.7s]  T:23.75 /0.00 B:43.95 /55.00 @:0 B@:103 W:?
+[ 103.7s] echo:busy: processing
+[ 103.7s]  T:23.69 /0.00 B:44.07 /55.00 @:0 B@:103 W:?
+[ 104.7s]  T:23.75 /0.00 B:44.28 /55.00 @:0 B@:103 W:?
+[ 105.7s] echo:busy: processing
+[ 105.7s]  T:23.87 /0.00 B:44.37 /55.00 @:0 B@:103 W:?
+[ 106.7s]  T:23.87 /0.00 B:44.58 /55.00 @:0 B@:103 W:?
+[ 107.7s] echo:busy: processing
+[ 107.7s]  T:23.84 /0.00 B:44.68 /55.00 @:0 B@:103 W:?
+[ 108.7s]  T:23.84 /0.00 B:44.89 /55.00 @:0 B@:103 W:?
+[ 109.7s] echo:busy: processing
+[ 109.7s]  T:23.91 /0.00 B:44.96 /55.00 @:0 B@:103 W:?
+[ 110.7s]  T:24.00 /0.00 B:45.18 /55.00 @:0 B@:103 W:?
+[ 111.7s] echo:busy: processing
+[ 111.7s]  T:23.94 /0.00 B:45.43 /55.00 @:0 B@:103 W:?
+[ 112.7s]  T:23.87 /0.00 B:45.46 /55.00 @:0 B@:103 W:?
+[ 113.7s] echo:busy: processing
+[ 113.7s]  T:24.00 /0.00 B:45.70 /55.00 @:0 B@:103 W:?
+[ 114.8s]  T:23.97 /0.00 B:45.74 /55.00 @:0 B@:103 W:?
+[ 115.8s] echo:busy: processing
+[ 115.8s]  T:23.97 /0.00 B:46.02 /55.00 @:0 B@:103 W:?
+[ 116.8s]  T:24.00 /0.00 B:46.09 /55.00 @:0 B@:103 W:?
+[ 117.8s] echo:busy: processing
+[ 117.8s]  T:24.00 /0.00 B:46.26 /55.00 @:0 B@:103 W:?
+[ 118.8s]  T:23.97 /0.00 B:46.52 /55.00 @:0 B@:103 W:?
+[ 119.8s] echo:busy: processing
+[ 119.8s]  T:23.97 /0.00 B:46.56 /55.00 @:0 B@:103 W:?
+[ 120.8s]  T:24.00 /0.00 B:46.83 /55.00 @:0 B@:103 W:?
+[ 121.8s] echo:busy: processing
+[ 121.8s]  T:24.03 /0.00 B:46.89 /55.00 @:0 B@:103 W:?
+[ 122.8s]  T:24.03 /0.00 B:47.15 /55.00 @:0 B@:103 W:?
+[ 123.8s] echo:busy: processing
+[ 123.8s]  T:23.97 /0.00 B:47.20 /55.00 @:0 B@:103 W:?
+[ 124.8s]  T:23.97 /0.00 B:47.39 /55.00 @:0 B@:103 W:?
+[ 125.8s] echo:busy: processing
+[ 125.8s]  T:23.97 /0.00 B:47.56 /55.00 @:0 B@:103 W:?
+[ 126.8s]  T:23.97 /0.00 B:47.67 /55.00 @:0 B@:103 W:?
+[ 127.8s] echo:busy: processing
+[ 127.8s]  T:23.97 /0.00 B:47.94 /55.00 @:0 B@:103 W:?
+[ 128.8s]  T:24.03 /0.00 B:47.96 /55.00 @:0 B@:103 W:?
+[ 129.8s] echo:busy: processing
+[ 129.8s]  T:24.00 /0.00 B:48.24 /55.00 @:0 B@:103 W:?
+[ 130.8s]  T:24.00 /0.00 B:48.34 /55.00 @:0 B@:103 W:?
+[ 131.8s] echo:busy: processing
+[ 131.8s]  T:24.03 /0.00 B:48.50 /55.00 @:0 B@:103 W:?
+[ 132.8s]  T:24.00 /0.00 B:48.71 /55.00 @:0 B@:103 W:?
+[ 133.8s] echo:busy: processing
+[ 133.8s]  T:24.03 /0.00 B:48.80 /55.00 @:0 B@:103 W:?
+[ 134.8s]  T:24.00 /0.00 B:49.06 /55.00 @:0 B@:103 W:?
+[ 135.8s] echo:busy: processing
+[ 135.8s]  T:24.00 /0.00 B:49.06 /55.00 @:0 B@:103 W:?
+[ 136.8s]  T:24.00 /0.00 B:49.30 /55.00 @:0 B@:103 W:?
+[ 137.8s] echo:busy: processing
+[ 137.8s]  T:23.97 /0.00 B:49.40 /55.00 @:0 B@:103 W:?
+[ 138.8s]  T:24.00 /0.00 B:49.63 /55.00 @:0 B@:103 W:?
+[ 139.8s] echo:busy: processing
+[ 139.8s]  T:23.97 /0.00 B:49.82 /55.00 @:0 B@:103 W:?
+[ 140.8s]  T:24.03 /0.00 B:49.91 /55.00 @:0 B@:103 W:?
+[ 141.8s] echo:busy: processing
+[ 141.8s]  T:24.03 /0.00 B:50.17 /55.00 @:0 B@:103 W:0
+[ 142.4s] ok P15 B1
+[ 144.4s] echo:busy: processing
+[ 146.4s] echo:busy: processing
+[ 148.4s] echo:busy: processing
+[ 150.4s] echo:busy: processing
+[ 152.4s] echo:busy: processing
+[ 154.4s] echo:busy: processing
+[ 156.4s] echo:busy: processing
+[ 158.4s] echo:busy: processing
+[ 160.4s] echo:busy: processing
+[ 162.4s] echo:busy: processing
+[ 164.8s] echo:busy: processing
+[ 167.8s] echo:busy: processing
+[ 169.8s] echo:busy: processing
+[ 171.8s] echo:busy: processing
+[ 173.8s] echo:busy: processing
+[ 175.8s] echo:busy: processing
+[ 177.8s] echo:busy: processing
+[ 180.2s] echo:busy: processing
+[ 183.2s] echo:busy: processing
+[ 185.2s] echo:busy: processing
+[ 187.2s] echo:busy: processing
+[ 189.3s] echo:busy: processing
+[ 191.3s] echo:busy: processing
+[ 193.3s] echo:busy: processing
+[ 195.7s] echo:busy: processing
+[ 198.7s] echo:busy: processing
+[ 200.7s] echo:busy: processing
+[ 202.7s] echo:busy: processing
+[ 204.7s] echo:busy: processing
+[ 206.7s] echo:busy: processing
+[ 208.7s] echo:busy: processing
+[ 211.3s] echo:busy: processing
+[ 214.3s] echo:busy: processing
+[ 216.3s] echo:busy: processing
+[ 218.3s] echo:busy: processing
+[ 220.3s] echo:busy: processing
+[ 222.3s] echo:busy: processing
+[ 224.3s] echo:busy: processing
+[ 226.7s] echo:busy: processing
+[ 229.7s] echo:busy: processing
+[ 231.7s] echo:busy: processing
+[ 233.7s] echo:busy: processing
+[ 235.7s] echo:busy: processing
+[ 237.7s] echo:busy: processing
+[ 239.7s] echo:busy: processing
+[ 242.1s] echo:busy: processing
+[ 245.3s] echo:busy: processing
+[ 247.3s] echo:busy: processing
+[ 249.3s] echo:busy: processing
+[ 251.3s] echo:busy: processing
+[ 253.3s] echo:busy: processing
+[ 255.3s] echo:busy: processing
+[ 257.7s] echo:busy: processing
+[ 260.7s] echo:busy: processing
+[ 262.7s] echo:busy: processing
+[ 264.8s] echo:busy: processing
+[ 266.8s] echo:busy: processing
+[ 268.8s] echo:busy: processing
+[ 270.8s] echo:busy: processing
+[ 273.4s] echo:busy: processing
+[ 276.4s] echo:busy: processing
+[ 278.4s] echo:busy: processing
+[ 280.4s] echo:busy: processing
+[ 282.4s] echo:busy: processing
+[ 284.4s] echo:busy: processing
+[ 286.4s] echo:busy: processing
+[ 288.8s] echo:busy: processing
+[ 291.8s] echo:busy: processing
+[ 293.8s] echo:busy: processing
+[ 295.8s] echo:busy: processing
+[ 297.8s] echo:busy: processing
+[ 299.8s] echo:busy: processing
+[ 301.8s] echo:busy: processing
+[ 304.2s] echo:busy: processing
+[ 307.2s] echo:busy: processing
+[ 309.2s] echo:busy: processing
+[ 311.2s] echo:busy: processing
+[ 313.2s] echo:busy: processing
+[ 315.2s] echo:busy: processing
+[ 317.2s] echo:busy: processing
+[ 319.6s] echo:busy: processing
+[ 322.8s] echo:busy: processing
+[ 324.8s] echo:busy: processing
+[ 326.8s] echo:busy: processing
+[ 328.6s] echo:busy: processing
+[ 330.6s] echo:busy: processing
+[ 332.6s] echo:busy: processing
+[ 335.2s] echo:busy: processing
+[ 338.3s] echo:busy: processing
+[ 340.3s] echo:busy: processing
+[ 342.3s] echo:busy: processing
+[ 344.3s] echo:busy: processing
+[ 346.3s] echo:busy: processing
+[ 348.3s] echo:busy: processing
+[ 350.7s] echo:busy: processing
+[ 353.7s] echo:busy: processing
+[ 355.7s] echo:busy: processing
+[ 357.7s] echo:busy: processing
+[ 359.7s] echo:busy: processing
+[ 361.7s] echo:busy: processing
+[ 363.7s] echo:busy: processing
+[ 366.3s] echo:busy: processing
+[ 369.3s] echo:busy: processing
+[ 371.3s] echo:busy: processing
+[ 373.3s] echo:busy: processing
+[ 375.3s] echo:busy: processing
+[ 377.3s] echo:busy: processing
+[ 379.3s] echo:busy: processing
+[ 381.7s] echo:busy: processing
+[ 384.7s] echo:busy: processing
+[ 386.7s] echo:busy: processing
+[ 388.7s] echo:busy: processing
+[ 390.7s] echo:busy: processing
+[ 392.7s] echo:busy: processing
+[ 394.7s] echo:busy: processing
+[ 397.1s] echo:busy: processing
+[ 400.1s] echo:busy: processing
+[ 402.1s] echo:busy: processing
+[ 404.1s] echo:busy: processing
+[ 406.1s] echo:busy: processing
+[ 408.1s] echo:busy: processing
+[ 410.1s] echo:busy: processing
+[ 412.7s] echo:busy: processing
+[ 415.8s] echo:busy: processing
+[ 417.8s] echo:busy: processing
+[ 419.8s] echo:busy: processing
+[ 421.8s] echo:busy: processing
+[ 423.8s] echo:busy: processing
+[ 425.8s] echo:busy: processing
+[ 428.2s] echo:busy: processing
+[ 431.2s] echo:busy: processing
+[ 433.2s] echo:busy: processing
+[ 435.2s] echo:busy: processing
+[ 437.2s] echo:busy: processing
+[ 439.2s] echo:busy: processing
+[ 441.2s] echo:busy: processing
+[ 443.8s] echo:busy: processing
+[ 446.8s] echo:busy: processing
+[ 448.8s] echo:busy: processing
+[ 450.8s] echo:busy: processing
+[ 452.8s] echo:busy: processing
+[ 454.8s] echo:busy: processing
+[ 456.8s] echo:busy: processing
+[ 458.8s] echo:busy: processing
+[ 460.8s] echo:busy: processing
+[ 462.8s] echo:busy: processing
+[ 463.4s] Error:Autolevel failed
+[ 463.4s] X:-5.00 Y:291.00 Z:6.44 E:0.00 Count X:-504 Y:29100 Z:10298
+[ 463.4s] ok P15 B2
+[ 463.4s] ok P15 B3
+[ 463.4s] ok P15 B4
+[ 780.0s] closed; boot seen: True

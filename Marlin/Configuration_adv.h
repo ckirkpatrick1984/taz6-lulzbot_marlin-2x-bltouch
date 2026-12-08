@@ -440,7 +440,11 @@
   #endif
 #endif
 
-//#define Z_DUAL_STEPPER_DRIVERS
+#if defined(LULZBOT_USE_Z2_ON_E1)
+  // Project addition: Z2 is assigned to the first free extruder driver (E1)
+  // automatically (pins.h, Z2_E_INDEX).
+  #define Z_DUAL_STEPPER_DRIVERS
+#endif
 #if ENABLED(Z_DUAL_STEPPER_DRIVERS)
   //#define Z_DUAL_ENDSTOPS
   #if ENABLED(Z_DUAL_ENDSTOPS)
@@ -602,13 +606,20 @@
  * Z Steppers Auto-Alignment
  * Add the G34 command to align multiple Z steppers using a bed probe.
  */
-//#define Z_STEPPER_AUTO_ALIGN
+#if defined(LULZBOT_USE_Z2_ON_E1)
+  #define Z_STEPPER_AUTO_ALIGN
+#endif
 #if ENABLED(Z_STEPPER_AUTO_ALIGN)
   // Define probe X and Y positions for Z1, Z2 [, Z3]
-  #define Z_STEPPER_ALIGN_X { 10, 150, 290 }
-  #define Z_STEPPER_ALIGN_Y { 290, 10, 290 }
+  // Project values: PROBE positions (G34 probes probe-relative). Z1 = left
+  // motor, Z2 = right motor. X 30/270 = the G29 grid's outer columns; X 30
+  // keeps the nozzle (probe offset +35) at X-5, clear of the left wiper pad.
+  // Y 150 = bed centre (nozzle Y199). The leadscrews sit outside these
+  // points, so each pass under-corrects slightly; iterations converge it.
+  #define Z_STEPPER_ALIGN_X { 30, 270 }
+  #define Z_STEPPER_ALIGN_Y { 150, 150 }
   // Set number of iterations to align
-  #define Z_STEPPER_ALIGN_ITERATIONS 3
+  #define Z_STEPPER_ALIGN_ITERATIONS 5
   // Enable to restore leveling setup after operation
   #define RESTORE_LEVELING_AFTER_G34
 

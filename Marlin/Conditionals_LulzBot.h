@@ -2464,9 +2464,25 @@
     // Values 0-255 (RAMBO 135 = ~0.75A, 185 = ~1A)
     #define DIGIPOT_CURRENT(mA) ((mA-750)/5+135)
 
+    #if defined(LULZBOT_USE_Z2_ON_E1)
+        // Project addition (Overworld TAZ 6, 2026-12-08): 1075 mA was LulzBot's
+        // value for BOTH Z motors on one driver. With one motor per driver the
+        // left (Z) motor, which never idles, got too hot to hold after a G34 +
+        // G29 run. 750 mA tested on hardware the same day (live M907 Z135 B135):
+        // G34 0.08 -> 0.01 mm in 2 passes, full G29 completed.
+        #undef  LULZBOT_MOTOR_CURRENT_Z
+        #define LULZBOT_MOTOR_CURRENT_Z 750 // mA
+    #endif
+
     #if LULZBOT_EXTRUDERS == 1
         #define LULZBOT_MOTOR_CURRENT_E0 LULZBOT_MOTOR_CURRENT_E
-        #define LULZBOT_MOTOR_CURRENT_E1 LULZBOT_MOTOR_CURRENT_E
+        #if defined(LULZBOT_USE_Z2_ON_E1)
+            // Project addition: E1 drives the second Z motor, so it gets the
+            // Z current. Both Z motors must run at the same current.
+            #define LULZBOT_MOTOR_CURRENT_E1 LULZBOT_MOTOR_CURRENT_Z
+        #else
+            #define LULZBOT_MOTOR_CURRENT_E1 LULZBOT_MOTOR_CURRENT_E
+        #endif
     #endif
 
     #define LULZBOT_DIGIPOT_MOTOR_CURRENT { \

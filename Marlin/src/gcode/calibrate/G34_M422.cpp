@@ -62,6 +62,8 @@ inline void set_all_z_lock(const bool lock) {
  * Parameters: I<iterations> T<accuracy> A<amplification>
  */
 void GcodeSuite::G34() {
+  LULZBOT_ENABLE_PROBE_PINS // project fix: see "probe input switched off" after homing below
+
   if (DEBUGGING(LEVELING)) {
     DEBUG_ECHOLNPGM(">>> G34");
     log_machine_info();
@@ -133,6 +135,16 @@ void GcodeSuite::G34() {
 
     // Home before the alignment procedure
     if (homing_needed()) home_all_axes();
+
+    // Project fix (Overworld TAZ 6, 2026-12-08): the LulzBot fork keeps the
+    // probe input switched off outside commands that switch it on
+    // (LULZBOT_ENABLE_PROBE_PINS in G28 and G29; the epp at the top of G34
+    // switches it off again on return). Upstream G34 never did, so the BLTouch
+    // triggered but the board ignored it and the nozzle went into the bed
+    // ("Probing failed", overworld/logs/g34-first-usb-2026-12-08.log).
+    // Switched on here, after homing, because G28's own guard switches it off
+    // when the homing above finishes.
+    LULZBOT_SET_PROBE_PINS_STATE(true)
 
     // Move the Z coordinate realm towards the positive - dirty trick
     current_position[Z_AXIS] -= z_probe * 0.5;

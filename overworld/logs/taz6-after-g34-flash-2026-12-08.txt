@@ -1,0 +1,136 @@
+[   0.0s] opened /dev/ttyACM0
+[   0.2s] 0 Z0.00 S3.00
+[   1.2s] start
+[   1.2s] echo:Marlin 2.0.0.144
+[   1.2s] echo: Last Updated:  | Author: (Aleph Objects Inc., LulzBot Git Repository)
+[   1.2s] echo:Compiled: Dec  8 2026
+[   1.2s] echo: Free Memory: 2502  PlannerBufferBytes: 1392
+[   5.2s] >>> M115
+[   5.2s] >>> M503
+[   5.2s] >>> M119
+[   6.9s] echo:V67 stored settings retrieved (658 bytes; crc 39471)
+[   6.9s] echo:  G21    ; Units in mm (mm)
+[   6.9s] echo:  M149 C ; Units in Celsius
+[   6.9s] echo:Steps per unit:
+[   6.9s] echo: M92 X100.70 Y100.00 Z1600.00 E838.50
+[   6.9s] echo:Maximum feedrates (units/s):
+[   6.9s] echo:  M203 X300.00 Y300.00 Z3.00 E25.00
+[   6.9s] echo:Maximum Acceleration (units/s2):
+[   6.9s] echo:  M201 X9000.00 Y9000.00 Z100.00 E9000.00
+[   6.9s] echo:Acceleration (units/s2): P<print_accel> R<retract_accel> T<travel_accel>
+[   6.9s] echo:  M204 P500.00 R3000.00 T500.00
+[   6.9s] echo:Advanced: B<min_segment_time_us> S<min_feedrate> T<min_travel_feedrate> X<max_x_jerk> Y<max_y_jerk> Z<max_z_jerk> E<max_e_jerk>
+[   6.9s] echo:  M205 B20000.00 S0.00 T0.00 X8.00 Y8.00 Z0.40 E10.00
+[   6.9s] echo:Auto Bed Leveling:
+[   6.9s] echo:  M420 S0 Z0.00
+[   6.9s] echo:  G29 W I0 J0 Z-0.72075
+[   6.9s] echo:  G29 W I1 J0 Z-0.35950
+[   6.9s] echo:  G29 W I2 J0 Z-0.11700
+[   6.9s] echo:  G29 W I3 J0 Z0.04125
+[   6.9s] echo:  G29 W I4 J0 Z0.01125
+[   6.9s] echo:  G29 W I0 J1 Z-0.59650
+[   6.9s] echo:  G29 W I1 J1 Z-0.28687
+[   6.9s] echo:  G29 W I2 J1 Z-0.08812
+[   6.9s] echo:  G29 W I3 J1 Z0.09100
+[   6.9s] echo:  G29 W I4 J1 Z0.14200
+[   6.9s] echo:  G29 W I0 J2 Z-0.45525
+[   6.9s] echo:  G29 W I1 J2 Z-0.18050
+[   6.9s] echo:  G29 W I2 J2 Z-0.01737
+[   6.9s] echo:  G29 W I3 J2 Z0.13125
+[   6.9s] echo:  G29 W I4 J2 Z0.18400
+[   6.9s] echo:  G29 W I0 J3 Z-0.41600
+[   6.9s] echo:  G29 W I1 J3 Z-0.16187
+[   6.9s] echo:  G29 W I2 J3 Z-0.02937
+[   6.9s] echo:  G29 W I3 J3 Z0.08113
+[   6.9s] echo:  G29 W I4 J3 Z0.08763
+[   6.9s] echo:  G29 W I0 J4 Z-0.54537
+[   6.9s] echo:  G29 W I1 J4 Z-0.17375
+[   6.9s] echo:  G29 W I2 J4 Z-0.02387
+[   6.9s] echo:  G29 W I3 J4 Z0.06863
+[   6.9s] echo:  G29 W I4 J4 Z0.01300
+[   6.9s] echo:Material heatup parameters:
+[   6.9s] echo:  M145 S0 H200 B70 F0
+[   6.9s] echo:  M145 S1 H240 B110 F0
+[   6.9s] echo:PID settings:
+[   6.9s] echo:  M301 P58.16 I6.57 D128.64
+[   6.9s] echo:  M304 P177.79 I31.00 D679.70
+[   6.9s] echo:Z-Probe Offset (mm):
+[   6.9s] echo:  M851 Z-1.44
+[   6.9s] echo:Linear Advance:
+[   6.9s] echo:  M900 K0.00
+[   6.9s] echo:Filament load/unload lengths:
+[   6.9s] echo:  M603 L40.00 U80.00
+[   6.9s] echo:Backlash compensation:
+[   6.9s] echo:  M425 F0.00 X0.00 Y0.00 Z0.00 S3.00
+[   8.3s] FIRMWARE_NAME:Marlin  FIRMWARE_VERSION:2.0.0.144 EXTRUDER_TYPE:SingleExtruder SOURCE_CODE_URL:https://code.alephobjects.com/diffusion/MARLIN PROTOCOL_VERSION:1.0 MACHINE_TYPE:LulzBot TAZ 6 EXTRUDER_COUNT:1 UUID:845f003c-aebd-4e53-a6b9-7d0984fde609
+[   8.3s] Cap:SERIAL_XON_XOFF:0
+[   8.3s] Cap:BINARY_FILE_TRANSFER:0
+[   8.3s] Cap:EEPROM:1
+[   8.3s] Cap:VOLUMETRIC:0
+[   8.3s] Cap:AUTOREPORT_TEMP:1
+[   8.3s] Cap:PROGRESS:0
+[   8.3s] Cap:PRINT_JOB:1
+[   8.3s] Cap:AUTOLEVEL:1
+[   8.3s] Cap:Z_PROBE:1
+[   8.3s] Cap:LEVELING_DATA:1
+[   8.3s] Cap:BUILD_PERCENT:1
+[   8.3s] Cap:SOFTWARE_POWER:0
+[   8.3s] Cap:TOGGLE_LIGHTS:0
+[   8.3s] Cap:CASE_LIGHT_BRIGHTNESS:0
+[   8.3s] Cap:EMERGENCY_PARSER:1
+[   8.3s] Cap:PROMPT_SUPPORT:0
+[   8.3s] Cap:AUTOREPORT_SD_STATUS:0
+[   8.3s] Cap:THERMAL_PROTECTION:1
+[   8.3s] Cap:MOTION_MODES:0
+[   8.3s] Cap:CHAMBER_TEMPERATURE:0
+[   8.3s] ok P15 B2
+[   8.3s]   G21    ; Units in mm (mm)
+[   8.3s]   M149 C ; Units in Celsius
+[   8.3s]   M92 X100.70 Y100.00 Z1600.00 E838.50
+[   8.3s]   M203 X300.00 Y300.00 Z3.00 E25.00
+[   8.3s]   M201 X9000.00 Y9000.00 Z100.00 E9000.00
+[   8.3s]   M204 P500.00 R3000.00 T500.00
+[   8.3s]   M205 B20000.00 S0.00 T0.00 X8.00 Y8.00 Z0.40 E10.00
+[   8.3s]   M420 S0 Z0.00
+[   8.3s]   G29 W I0 J0 Z-0.72075
+[   8.3s]   G29 W I1 J0 Z-0.35950
+[   8.3s]   G29 W I2 J0 Z-0.11700
+[   8.3s]   G29 W I3 J0 Z0.04125
+[   8.3s]   G29 W I4 J0 Z0.01125
+[   8.3s]   G29 W I0 J1 Z-0.59650
+[   8.3s]   G29 W I1 J1 Z-0.28687
+[   8.3s]   G29 W I2 J1 Z-0.08812
+[   8.3s]   G29 W I3 J1 Z0.09100
+[   8.3s]   G29 W I4 J1 Z0.14200
+[   8.3s]   G29 W I0 J2 Z-0.45525
+[   8.3s]   G29 W I1 J2 Z-0.18050
+[   8.3s]   G29 W I2 J2 Z-0.01737
+[   8.3s]   G29 W I3 J2 Z0.13125
+[   8.3s]   G29 W I4 J2 Z0.18400
+[   8.3s]   G29 W I0 J3 Z-0.41600
+[   8.3s]   G29 W I1 J3 Z-0.16187
+[   8.3s]   G29 W I2 J3 Z-0.02937
+[   8.3s]   G29 W I3 J3 Z0.08113
+[   8.3s]   G29 W I4 J3 Z0.08763
+[   8.3s]   G29 W I0 J4 Z-0.54537
+[   8.3s]   G29 W I1 J4 Z-0.17375
+[   8.3s]   G29 W I2 J4 Z-0.02387
+[   8.3s]   G29 W I3 J4 Z0.06863
+[   8.3s]   G29 W I4 J4 Z0.01300
+[   8.3s]   M145 S0 H200 B70 F0
+[   8.3s]   M145 S1 H240 B110 F0
+[   8.3s]   M301 P58.16 I6.57 D128.64
+[   8.3s]   M304 P177.79 I31.00 D679.70
+[   8.3s]   M851 Z-1.44
+[   8.3s]   M900 K0.00
+[   8.3s]   M603 L40.00 U80.00
+[   8.3s]   M425 F0.00 X0.00 Y0.00 Z0.00 S3.00
+[   8.3s] ok P15 B3
+[   8.7s] Reporting endstop status
+[   8.7s] x_min: open
+[   8.7s] x_max: open
+[   8.7s] y_min: open
+[   8.7s] y_max: open
+[   8.7s] z_min: TRIGGERED
+[   9.5s] ok P15 B4
+[  10.1s] closed; boot seen: True

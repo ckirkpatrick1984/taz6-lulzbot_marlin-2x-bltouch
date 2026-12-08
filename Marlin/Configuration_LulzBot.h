@@ -54,4 +54,13 @@
 // configuration instead.
 #define LULZBOT_USE_BLTOUCH
 
+// Project addition (Overworld TAZ 6, 2026-12-08): the two Z motors are on
+// separate drivers -- left motor on the Z driver (Z1), right motor on the
+// otherwise unused E1 driver (Z2) -- so G34 can level the X gantry with the
+// BLTouch. Needs the BLTouch, and the rewired harness: with both motors still
+// on the Z header, G34 would move only one side's driver and nothing else.
+#if defined(LULZBOT_USE_BLTOUCH)
+  #define LULZBOT_USE_Z2_ON_E1
+#endif
+
 #endif /* CONFIGURATION_LULZBOT */
