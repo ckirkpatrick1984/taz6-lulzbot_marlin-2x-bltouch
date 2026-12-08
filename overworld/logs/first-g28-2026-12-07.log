@@ -1,0 +1,56 @@
+[   1.2s] start
+[   1.2s] echo:Marlin 2.0.0.144
+[   6.5s] echo:V67 stored settings retrieved (658 bytes; crc 41965)
+[   6.5s] echo: M92 X100.70 Y100.00 Z1600.00 E838.50
+[   9.1s] >>> G28
+[  11.2s] echo:busy: processing
+[  13.2s] echo:busy: processing
+[  15.3s] echo:busy: processing
+[  17.9s] echo:busy: processing
+[  19.9s] echo:busy: processing
+[  22.0s] echo:busy: processing
+[  24.0s] echo:busy: processing
+[  25.8s] echo:busy: processing
+[  27.9s] echo:busy: processing
+[  29.9s] echo:busy: processing
+[  31.9s] echo:busy: processing
+[  34.0s] echo:busy: processing
+[  36.0s] echo:busy: processing
+[  38.1s] echo:busy: processing
+[  39.9s] echo:busy: processing
+[  41.9s] echo:busy: processing
+[  43.9s] echo:busy: processing
+[  46.0s] echo:busy: processing
+[  48.0s] echo:busy: processing
+[  50.0s] echo:busy: processing
+[  51.9s] echo:busy: processing
+[  53.9s] echo:busy: processing
+[  55.9s] echo:busy: processing
+[  58.0s] echo:busy: processing
+[  60.0s] echo:busy: processing
+[  62.1s] echo:busy: processing
+[  63.9s] echo:busy: processing
+[  65.9s] echo:busy: processing
+[  67.9s] echo:busy: processing
+[  70.0s] echo:busy: processing
+[  72.0s] echo:busy: processing
+[  74.1s] echo:busy: processing
+[  76.7s] echo:busy: processing
+[  78.7s] echo:busy: processing
+[  80.8s] echo:busy: processing
+[  82.8s] echo:busy: processing
+[  84.8s] echo:busy: processing
+[  85.7s] X:110.00 Y:184.00 Z:8.65 E:0.00 Count X:11077 Y:18400 Z:13840
+[  85.7s] ok P15 B4
+[  85.7s] ### G28 finished: True
+[  85.7s] >>> M114
+[  85.9s] X:110.00 Y:184.00 Z:8.65 E:0.00 Count X:11077 Y:18400 Z:13840
+[  85.9s] ok P15 B4
+[  85.9s] >>> M119
+[  86.5s] Reporting endstop status
+[  86.5s] x_min: open
+[  86.5s] x_max: open
+[  86.5s] y_min: open
+[  86.5s] y_max: open
+[  86.5s] z_min: TRIGGERED
+[  87.3s] ok P15 B4

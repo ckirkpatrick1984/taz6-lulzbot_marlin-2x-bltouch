@@ -46,7 +46,7 @@
 // set printer model and toolhead after the "LULZBOT_" and "TOOLHEAD_" respectively:
 
 #define LULZBOT_Oliveoil_TAZ6
-#define TOOLHEAD_CecropiaSilk_SingleExtruderAeroV2
+#define TOOLHEAD_Tilapia_SingleExtruder
 
 // Project addition (not upstream LulzBot): this printer's stock
 // electrical bed-washer probe has been replaced with a BLTouch.

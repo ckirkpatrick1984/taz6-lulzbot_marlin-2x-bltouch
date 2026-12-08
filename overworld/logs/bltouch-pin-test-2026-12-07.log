@@ -1,0 +1,27 @@
+[   1.2s] start
+[   1.2s] echo:Marlin 2.0.0.144
+[   7.2s] >>> M280 P0 S10
+[   8.6s] z_min: TRIGGERED
+[   8.8s] ### PIN SHOULD BE DOWN - push it up gently now
+[  10.0s] z_min: open
+[  11.2s] z_min: open
+[  12.6s] z_min: TRIGGERED
+[  14.3s] z_min: TRIGGERED
+[  15.9s] z_min: TRIGGERED
+[  17.5s] z_min: TRIGGERED
+[  19.2s] z_min: TRIGGERED
+[  20.8s] z_min: TRIGGERED
+[  22.4s] z_min: TRIGGERED
+[  24.1s] z_min: TRIGGERED
+[  25.7s] z_min: TRIGGERED
+[  27.3s] z_min: TRIGGERED
+[  28.9s] z_min: TRIGGERED
+[  30.6s] z_min: TRIGGERED
+[  32.2s] z_min: TRIGGERED
+[  33.8s] z_min: TRIGGERED
+[  35.5s] z_min: TRIGGERED
+[  37.1s] z_min: TRIGGERED
+[  38.7s] z_min: TRIGGERED
+[  39.7s] >>> M280 P0 S90
+[  42.0s] z_min: TRIGGERED
+[  42.4s] done

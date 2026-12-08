@@ -863,7 +863,17 @@
     #undef  LULZBOT_STANDARD_RIGHT_PROBE_BED_POSITION
     #undef  LULZBOT_STANDARD_FRONT_PROBE_BED_POSITION
     #undef  LULZBOT_STANDARD_BACK_PROBE_BED_POSITION
-    #define LULZBOT_STANDARD_LEFT_PROBE_BED_POSITION       10
+    // Overworld TAZ 6 (branch overworld-taz6): the Printables 556902 mount
+    // puts the probe 35mm RIGHT of the nozzle, so the probe can't get
+    // further left than X_MIN_POS + 35 = -20 + 35 = 15, or G29 aborts
+    // "out of bounds". LEFT was 20, but then the first point (probe X20 Y10)
+    // put the NOZZLE at X-15 Y59, right on the left wiper pad (nozzle X-17,
+    // Y25-95, LULZBOT_LEFT_WIPE_*): the nozzle pressed into the pad while
+    // probing (Cory saw it, 2026-12-07). LEFT 30 puts the nozzle at X-5,
+    // about 12mm from the pad centerline (Cory: "about 10mm" is enough).
+    // The other three still fit: RIGHT 270 -> nozzle 235 <= 300; FRONT 10 ->
+    // nozzle Y 59; BACK 245 -> nozzle Y 294 <= 303 (probe ceiling 303-49=254).
+    #define LULZBOT_STANDARD_LEFT_PROBE_BED_POSITION       30
     #define LULZBOT_STANDARD_RIGHT_PROBE_BED_POSITION     270
     #define LULZBOT_STANDARD_FRONT_PROBE_BED_POSITION      10
     #define LULZBOT_STANDARD_BACK_PROBE_BED_POSITION      245
@@ -970,7 +980,10 @@
     // TODO(hardware): not yet flash-tested/fine-tuned via M851 on real
     // hardware - the 3mm mechanical measurement is a starting point,
     // not a substitute for the standard paper-test/M851 calibration.
-    #define LULZBOT_Z_PROBE_OFFSET_FROM_EXTRUDER -3.0
+    // Overworld TAZ 6 (branch overworld-taz6): -1.65 is the mount
+    // designer's published M851 value (Printables 556902), not measured
+    // on this printer. Still needs the paper test (M851 + M500).
+    #define LULZBOT_Z_PROBE_OFFSET_FROM_EXTRUDER -1.65
     // User-measured BLTouch-to-nozzle offset: BLTouch is ~3.7mm left of
     // and ~46.4mm in front of the nozzle (facing the printer's front).
     // X_PROBE_OFFSET_FROM_EXTRUDER is "-left +right", Y is "-front
@@ -985,8 +998,13 @@
     // probe, which has no offset (the nozzle itself is the probe).
     // TODO(hardware): user-measured, NOT yet flash-tested on real
     // hardware.
-    #define LULZBOT_X_PROBE_OFFSET_FROM_EXTRUDER -4
-    #define LULZBOT_Y_PROBE_OFFSET_FROM_EXTRUDER -46
+    // Overworld TAZ 6 (branch overworld-taz6): different mount, Printables
+    // model 556902 "BLTouch mount for LulzBot TAZ 6". Designer's published
+    // offsets X35.01 Y-48.99 (Cory: "accurate enough"), so the probe is
+    // 35mm RIGHT of and 49mm IN FRONT of the nozzle. Rounded to integers.
+    // The -4/-46 above describe the other TAZ 6 (master branch).
+    #define LULZBOT_X_PROBE_OFFSET_FROM_EXTRUDER  35
+    #define LULZBOT_Y_PROBE_OFFSET_FROM_EXTRUDER -49
     // These bounds are what M851 and the LCD Z-offset menu will accept -
     // they are an input guardrail, not a safety mechanism, and the stock
     // -2/+5 pair was sized for the bed-washer probe's shallow trigger

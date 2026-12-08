@@ -1,0 +1,24 @@
+
+avrdude: AVR device initialized and ready to accept instructions
+
+Reading | ################################################## | 100% 0.01s
+
+avrdude: Device signature = 0x1e9801 (probably m2560)
+avrdude: reading input file "~/projects/marlin_variants/lulzbot-marlin-bltouch/taz6-lulzbot_marlin-2x-bltouch/firmware.hex"
+avrdude: writing flash (167960 bytes):
+
+Writing | ################################################## | 100% 26.96s
+
+avrdude: 167960 bytes of flash written
+avrdude: verifying flash memory against ~/projects/marlin_variants/lulzbot-marlin-bltouch/taz6-lulzbot_marlin-2x-bltouch/firmware.hex:
+avrdude: load data flash data from input file ~/projects/marlin_variants/lulzbot-marlin-bltouch/taz6-lulzbot_marlin-2x-bltouch/firmware.hex:
+avrdude: input file ~/projects/marlin_variants/lulzbot-marlin-bltouch/taz6-lulzbot_marlin-2x-bltouch/firmware.hex contains 167960 bytes
+avrdude: reading on-chip flash data:
+
+Reading | ################################################## | 100% 21.53s
+
+avrdude: verifying ...
+avrdude: 167960 bytes of flash verified
+
+avrdude done.  Thank you.
+

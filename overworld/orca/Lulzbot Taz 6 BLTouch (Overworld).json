@@ -1,0 +1,9 @@
+{
+    "from": "User",
+    "inherits": "Lulzbot Taz 6 0.5 nozzle",
+    "is_custom_defined": "0",
+    "machine_start_gcode": "; LulzBot TAZ 6 + BLTouch start (Overworld TAZ 6, Printables 556902 mount), rev 1 2026-12-07\n; Firmware: overworld-taz6 branch (BLTouch, Z homes at bed center with the probe).\n; No stock washer/home-button moves (G1 X-19 Y258, G1 X-10 Y293) and no G12 wipe:\n; the nozzle is not the probe any more. Temperatures come from the filament preset.\nM73 P0 ; clear LCD progress bar\nM75 ; start LCD print timer\nM107 ; part fan off\nM420 S0 ; leveling off until the new mesh\nG90 ; absolute positioning\nM82 ; absolute extrusion\nG92 E0 ; reset extruder\nM140 S{bed_temperature_initial_layer[0]} ; bed toward first-layer temp\nM104 S{nozzle_temperature_initial_layer[0] - 50} ; nozzle warm but below oozing\nG28 ; home X, Y, then Z with the BLTouch at bed center\nG1 Z10 F480 ; lift\nM117 Heating bed...\nM190 S{bed_temperature_initial_layer[0]} ; mesh at printing bed temp\nM117 Leveling...\nG29 ; BLTouch mesh\nM420 S1 ; mesh on\nG1 Z10 F480 ; lift\nG1 X5 Y3 F3000 ; front-left corner for the purge line\nM117 Heating nozzle...\nM109 S{nozzle_temperature_initial_layer[0]} ; first-layer nozzle temp\nG1 Z0.3 F480 ; purge height\nG92 E0\nG1 X100 E6 F600 ; purge line along the front edge\nG92 E0\nG1 Z2 F480 ; lift before the print starts\nM117 Printing...",
+    "name": "Lulzbot Taz 6 BLTouch (Overworld)",
+    "printer_settings_id": "Lulzbot Taz 6 BLTouch (Overworld)",
+    "version": "2.5.2.0"
+}

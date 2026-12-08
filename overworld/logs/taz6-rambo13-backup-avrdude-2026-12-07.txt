@@ -1,0 +1,14 @@
+
+avrdude: AVR device initialized and ready to accept instructions
+
+Reading | ################################################## | 100% 0.01s
+
+avrdude: Device signature = 0x1e9801 (probably m2560)
+avrdude: reading flash memory:
+
+Reading | ################################################## | 100% 33.57s
+
+avrdude: writing output file "~/projects/marlin_variants/lulzbot-marlin-bltouch/taz6-rambo13-stock-2.0.9.0.13-backup-2026-12-07.hex"
+
+avrdude done.  Thank you.
+
